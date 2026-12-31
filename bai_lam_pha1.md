@@ -1,9 +1,9 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 05
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
+- **Họ tên:**Đặng Đình Hiếu
+- **Lớp:**HN-KS26-CNTT2
+- **Link repository:**https://github.com/hieu08-eng/HN-KS26-CNTT2_GDWeb_H01
 - **Hệ điều hành (Windows/macOS):**
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
 
