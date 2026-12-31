@@ -3,8 +3,8 @@
 - **Mã đề:** 05
 - **Họ tên:** Đặng Đình Hiếu
 - **Lớp:**HN-KS26-CNTT2
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Link repository:**https://github.com/hieu08-eng/HN-KS26-CNTT2_GDWeb_H01/tree/main
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**chatpt gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
 ## 4.7. Responsive mobile-first
